@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><rect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22%231b3a2d%22/><circle cx=%2232%22 cy=%2232%22 r=%2218%22 fill=%22none%22 stroke=%22%23f0d58e%22 stroke-width=%224%22/><path d=%22M32 14v36M14 32h36%22 stroke=%22%23f0d58e%22 stroke-width=%224%22/></svg>">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="theme-color" content="#10251f">
+  <title>Palwal — Wildbound</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="game">
+    <div id="world" aria-label="3D forest exploration game"></div>
+    <div class="vignette"></div>
+    <header class="topbar">
+      <div class="brand"><div class="brand-mark">✳</div><div><div class="brand-name">PALWAL</div><div class="brand-sub">WILDBOUND EXPEDITION</div></div></div>
+      <div class="location"><span class="location-dot"></span><div><b id="zone-name">Whispering Woods</b><small>THE UNTAMED FRONTIER</small></div></div>
+      <div class="top-actions"><div class="weather"><span>☀</span><div><b>Clear skies</b><small>DAY 01 · 10:24 AM</small></div></div><button id="map-button" class="icon-button" aria-label="Open map">⌖</button><button id="sound-button" class="icon-button" aria-label="Toggle sound">♫</button></div>
+    </header>
+    <section class="mission-card">
+      <div class="eyebrow"><span class="sparkle">✦</span> FIELD JOURNAL <span class="mission-count">01 / 03</span></div>
+      <h1>Into the wild</h1><p>Every trail has a story. Start yours.</p>
+      <div class="quest"><div class="quest-icon">⌖</div><div class="quest-copy"><b>Explore the frontier</b><span id="explore-copy">Find the hidden places of Palwal</span></div><div id="explore-progress" class="quest-progress">0/3</div></div>
+      <div class="quest"><div class="quest-icon amber">◈</div><div class="quest-copy"><b>Gather for the journey</b><span id="gather-copy">Collect 3 wood and 2 stone</span></div><div id="gather-progress" class="quest-progress">0/5</div></div>
+      <button id="journal-button" class="journal-link">OPEN FIELD JOURNAL <span>↗</span></button>
+    </section>
+    <section class="status-card"><div class="status-heading"><span>YOUR PACK</span><button id="pack-button">•••</button></div><div class="pack-row"><div class="pack-item"><span class="pack-icon wood">▤</span><div><b id="wood-count">0</b><small>WOOD</small></div></div><div class="pack-item"><span class="pack-icon stone">◆</span><div><b id="stone-count">0</b><small>STONE</small></div></div><div class="pack-item"><span class="pack-icon ball">◉</span><div><b id="ball-count">8</b><small>MONSTER BALLS</small></div></div></div><div class="party-row"><div class="party-avatar">✦</div><div><b id="party-name">No companions yet</b><small>Find a wild creature to befriend</small></div><span class="party-arrow">›</span></div></section>
+    <div class="compass"><div class="compass-ring"><span class="north">N</span><span class="compass-needle">▲</span><span class="east">E</span><span class="south">S</span><span class="west">W</span></div></div>
+    <div class="discovery" id="discovery"><span>✦</span><div><b>NEW PLACE DISCOVERED</b><small id="discovery-name">Fernfall River</small></div></div>
+    <div class="toast" id="toast"></div>
+    <div class="crosshair">+</div>
+    <div class="interact-hint" id="interact-hint"><span class="keycap">E</span><span id="hint-label">Gather</span></div>
+    <div class="controls-hint"><span>W A S D</span> MOVE <i>·</i> <span>DRAG</span> LOOK <i>·</i> <span>E</span> INTERACT</div>
+    <div class="joystick" id="joystick"><div class="joy-base"><div class="joy-knob" id="joy-knob"></div></div></div>
+    <div class="mobile-actions"><button id="action-button" class="action-button"><span>✦</span><small>INTERACT</small></button><button id="throw-button" class="throw-button"><span>◉</span><small>THROW BALL</small></button></div>
+    <div id="capture-flash" class="capture-flash"></div>
+    <div id="modal-shade" class="modal-shade"><div class="modal"><button class="modal-close" id="modal-close">×</button><div class="eyebrow">PALWAL FIELD JOURNAL</div><h2>Discover the frontier</h2><p>Beyond the old trail lies a place untouched by maps. Wander through ancient woods, cross the Fernfall River, and find the caves tucked beneath the mountain.</p><div class="journal-list"><div><span>01</span><b>Explore three hidden places</b><small id="journal-explore">0 / 3 discovered</small></div><div><span>02</span><b>Gather wood & mountain stone</b><small id="journal-gather">0 wood · 0 stone</small></div><div><span>03</span><b>Make a wild friend</b><small id="journal-capture">No creatures captured yet</small></div></div><div class="modal-tip">TIP <span>Wild creatures are shy. Walk close, then toss a Monster Ball.</span></div><button class="resume-button" id="resume-button">BACK TO EXPLORING <span>→</span></button></div></div>
+  </main>
+  <script type="module" src="game.js"></script>
+</body>
+</html>
